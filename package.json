@@ -12,6 +12,7 @@
     "express": "^4.18.2",
     "moment": "^2.29.4",
     "minimist": "1.2.5"
+    "utilitish": "0.0.3"
   },
   "devDependencies": {
     "jest": "^29.7.0"
